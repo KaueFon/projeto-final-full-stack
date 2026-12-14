@@ -1,0 +1,6 @@
+config/.env
+config/.env
+*.log
+.DS_Store
+.idea/
+.vscode/
