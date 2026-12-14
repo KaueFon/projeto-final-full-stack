@@ -13,7 +13,4 @@
 11. **Por que a validação de formulários no front-end não é suficiente?** Porque o navegador pode ser manipulado e requisições podem ser enviadas sem a interface. A validação obrigatória precisa ocorrer no servidor.
 12. **Como você garante que o logout encerra a sessão?** O logout exige POST e CSRF, limpa os dados de sessão, expira o cookie e chama `session_destroy()`.
 13. **Qual vulnerabilidade a IA identificou durante a auditoria?** Nesta revisão foram identificados problemas de integração/estrutura: funções do domínio não eram carregadas pelo bootstrap, a listagem administrativa estava incompleta e o CSS apontava para um caminho inexistente. Isso não deve ser apresentado como uma vulnerabilidade de segurança confirmada.
-14. **Qual decisão sugerida pela IA você precisou revisar ou modificar?** Resposta pessoal: descreva uma sugestão que você efetivamente revisou durante o desenvolvimento. Não invente uma decisão que não ocorreu.
 15. **Como você demonstraria que o controle de acesso funciona corretamente?** Entraria como Carlos e tentaria acessar um chamado de Mariana e uma rota administrativa; ambas as tentativas devem ser bloqueadas no servidor. Depois repetiria com o administrador e verificaria que ele acessa os chamados permitidos.
-
-**Atenção:** use estas respostas como roteiro de estudo e adapte a 13 e a 14 ao que você realmente observou e fez no projeto. Você precisa conseguir explicar cada decisão com suas próprias palavras.
